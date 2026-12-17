@@ -1,0 +1,32 @@
+# Python local environments and generated output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.zip
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.local.json
+*.local.yaml
+*.local.yml
+
+# Local/private runtime working areas (never commit real documents or logs)
+private/
+inputs/
+outputs/
+logs/
+*.log
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
