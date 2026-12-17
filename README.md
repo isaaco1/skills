@@ -67,6 +67,10 @@ The skill directory is the root of its distribution package. Preserve relative p
 - Publish only code and assets we have the right to distribute. Use synthetic examples and test with them before releasing.
 - Check each release for accidental disclosure, run its tests and version its package. GitHub is the source of truth; marketplaces are optional distribution channels.
 
+## Publication safety
+
+Use the [publication safety guide](PUBLICATION_SAFETY.md) and reusable local guard to scan staged changes, Git history and distribution ZIPs before release. Enable the local Git hooks in each clone. Automated checks supplement, rather than replace, manual privacy and security review.
+
 ## Licence
 
 Unless a specific skill states otherwise, material in this repository is released under the [MIT License](LICENSE). Independently linked projects retain their own licences.
