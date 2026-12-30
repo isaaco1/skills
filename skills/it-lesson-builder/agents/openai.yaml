@@ -1,0 +1,4 @@
+interface:
+  display_name: "IT Lesson Builder"
+  short_description: "Build consistent, practical IT teaching decks"
+  default_prompt: "Use $it-lesson-builder to create the next curriculum-aligned IT lesson."

@@ -9,6 +9,7 @@ The aim is to build useful tools once, use them in real workflows and share inde
 | Skill | What it does | Source |
 | --- | --- | --- |
 | OCR PDF Processor | Suggests consistent JSON filenames and company classifications from existing OCR-generated metadata. Read-only agent skill with a Python CLI and optional desktop interface. | [OCR-PDF-Processor](https://github.com/isaaco1/OCR-PDF-Processor) |
+| IT Lesson Builder | Builds curriculum-aligned IT teaching presentations with practical exercises, teacher notes, source checks and consistent lesson design. | [IT Lesson Builder](skills/it-lesson-builder/SKILL.md) |
 
 The OCR processor is maintained in its own repository. This collection links to it rather than duplicating its code.
 
